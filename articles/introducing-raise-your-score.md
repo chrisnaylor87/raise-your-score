@@ -1,19 +1,18 @@
 ---
 title: Introducing Raise Your Score
 slug: introducing-raise-your-score
-description: A free, plain-English UK resource for understanding credit and building
-  better habits.
 seo_title: Introducing Raise Your Score | Raise Your Score
-summary: A free, plain-English UK resource for understanding credit and building better
-  habits.
+description: A free, plain-English UK resource for understanding credit and
+  building better habits.
+summary: A free, plain-English UK resource for understanding credit and building
+  better habits.
 category: Site updates
 author: Raise Your Score
-published: '2026-11-25'
-updated: '2026-11-25'
+published: 2026-11-25
+updated: 2026-11-25
 featured: false
 ---
-
-Raise Your Score is a free resource designed to make UK credit scores and credit reports easier to understand. The aim is to replace confusing jargon with practical information you can use at your own pace.
+**Raise Your Score** is a free resource designed to make UK credit scores and credit reports easier to understand. The aim is to replace confusing jargon with practical information you can use at your own pace.
 
 ## What you can use today
 
