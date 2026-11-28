@@ -1,19 +1,18 @@
 ---
 title: Why your credit score is different on every app
 slug: credit-scores-differ
-description: Understand why the three UK credit reference agencies can show different
-  numbers, and what matters more than the score.
 seo_title: Why your credit score is different on every app | Raise Your Score
-summary: Understand why the three UK credit reference agencies can show different
-  numbers, and what matters more than the score.
+description: Understand why the three UK credit reference agencies can show
+  different numbers, and what matters more than the score.
+summary: Understand why the three UK credit reference agencies can show
+  different numbers, and what matters more than the score.
 category: Credit education
 author: Raise Your Score
-published: '2026-11-25'
-updated: '2026-11-25'
+published: 2026-11-25
+updated: 2026-11-25
 featured: false
 ---
-
-Checking two credit score apps can leave you wondering which number is right. Both may be accurate within their own scoring systems. There is no single universal UK credit score.
+Checking two credit score apps can leave you wondering which number is right. Both may be accurate within their own scoring systems, and there is no single universal UK credit score.
 
 ## Different agencies, different scales
 
