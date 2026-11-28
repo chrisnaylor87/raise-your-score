@@ -1,17 +1,16 @@
 ---
 title: 5 things to do for your credit score before 2027
 slug: credit-score-before-2027
-description: Five manageable steps to start the new year with healthier credit habits.
 seo_title: 5 things to do for your credit score before 2027 | Raise Your Score
+description: Five manageable steps to start the New Year with healthier credit habits.
 summary: Five manageable steps to start the new year with healthier credit habits.
 category: Practical tips
 author: Raise Your Score
-published: '2026-11-25'
-updated: '2026-11-25'
+published: 2026-11-25
+updated: 2026-11-25
 featured: false
 ---
-
-You do not need to reinvent your finances before January. These five steps can help you understand your position and build a routine that lasts beyond the new year.
+EditYou do not need to reinvent your finances before January. These five steps can help you understand your position and build a routine that lasts beyond the new year.
 
 ## 1. Check your credit reports
 
