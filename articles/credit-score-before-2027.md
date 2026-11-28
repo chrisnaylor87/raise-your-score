@@ -10,7 +10,7 @@ published: 2026-11-25
 updated: 2026-11-25
 featured: false
 ---
-EditYou do not need to reinvent your finances before January. These five steps can help you understand your position and build a routine that lasts beyond the new year.
+You do not need to reinvent your finances before January. These five steps can help you understand your position and build a routine that lasts beyond the new year.
 
 ## 1. Check your credit reports
 
