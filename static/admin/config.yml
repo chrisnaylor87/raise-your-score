@@ -1,0 +1,30 @@
+backend:
+  name: github
+  repo: chrisnaylor87/raise-your-score
+  branch: main
+publish_mode: editorial_workflow
+media_folder: static/uploads
+public_folder: /uploads
+site_url: https://raiseyourscore.co.uk
+collections:
+  - name: articles
+    label: Credit Score Hub
+    folder: articles
+    create: true
+    slug: '{{fields.slug}}'
+    extension: md
+    format: frontmatter
+    fields:
+      - {label: Title, name: title, widget: string}
+      - {label: URL slug (do not change after publishing), name: slug, widget: string, pattern: ['^[a-z0-9]+(-[a-z0-9]+)*$', 'Use lowercase letters, numbers and hyphens']}
+      - {label: SEO title, name: seo_title, widget: string, required: false}
+      - {label: SEO description, name: description, widget: text}
+      - {label: Card summary, name: summary, widget: text}
+      - {label: Article introduction, name: lede, widget: text, required: false}
+      - {label: Category, name: category, widget: string, default: Practical tips}
+      - {label: Author, name: author, widget: string, default: Chris Naylor}
+      - {label: Published, name: published, widget: datetime, date_format: YYYY-MM-DD, time_format: false, format: YYYY-MM-DD}
+      - {label: Last updated, name: updated, widget: datetime, date_format: YYYY-MM-DD, time_format: false, format: YYYY-MM-DD, required: false}
+      - {label: Featured article, name: featured, widget: boolean, default: false}
+      - {label: Featured label, name: feature_label, widget: string, required: false}
+      - {label: Article, name: body, widget: markdown}

@@ -1,0 +1,9 @@
+[build]
+  command = "python build.py"
+  publish = "_site"
+[build.environment]
+  PYTHON_VERSION = "3.12"
+[[headers]]
+  for = "/admin/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"

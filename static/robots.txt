@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://raiseyourscore.co.uk/sitemap.xml

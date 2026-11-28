@@ -1,0 +1,119 @@
+<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Credit Score Hub | Raise Your Score</title><meta name="description" content="UK credit education, practical tips and Raise Your Score updates."><link rel="canonical" href="https://raiseyourscore.co.uk/hub/"><meta name="theme-color" content="#084F4B"><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23F3F7F6'/%3E%3Crect x='20' y='62' width='11' height='18' rx='5.5' fill='%23D8553F'/%3E%3Crect x='36.3' y='48' width='11' height='32' rx='5.5' fill='%23F2B138'/%3E%3Crect x='52.6' y='34' width='11' height='46' rx='5.5' fill='%236FA33A'/%3E%3Crect x='68.9' y='20' width='11' height='60' rx='5.5' fill='%230B6E69'/%3E%3C/svg%3E"><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet"><meta property="og:type" content="website"><meta property="og:title" content="Credit Score Hub"><meta property="og:description" content="UK credit education, practical tips and Raise Your Score updates."><meta property="og:url" content="https://raiseyourscore.co.uk/hub/"><meta property="og:image" content="https://raiseyourscore.co.uk/og-image.png"><meta name="twitter:card" content="summary_large_image"><style>
+:root{
+  --paper:#F3F7F6; --ink:#10242B; --muted:#4C6169; --line:#CBD9D6;
+  --teal:#0B6E69; --teal-d:#084F4B; --amber:#F2B138; --coral:#D8553F; --white:#fff;
+  --display:"Bricolage Grotesque",Georgia,"Times New Roman",serif;
+  --body:"Instrument Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:4.5rem}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.6 var(--body)}
+a{color:var(--teal-d)}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.wrap{max-width:860px;margin:0 auto;padding:0 1.25rem}
+h1,h2,h3{font-family:var(--display);line-height:1.1;margin:0}
+h1{font-size:clamp(2.4rem,8vw,4.4rem);font-weight:700;letter-spacing:-.02em}
+h2{font-size:clamp(1.7rem,5vw,2.4rem);font-weight:700;letter-spacing:-.01em;margin-bottom:.6rem}
+h3{font-size:1.2rem;font-weight:600}
+section{padding:3.5rem 0;border-top:1px solid var(--line)}
+.lede{color:var(--muted);max-width:60ch;margin:.4rem 0 1.5rem}
+
+.topbar{position:sticky;top:0;z-index:20;background:var(--teal-d);color:var(--white)}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-top:.8rem;padding-bottom:.8rem}
+.brand{display:inline-flex;align-items:center;gap:.6rem;font:700 1.15rem var(--display);color:var(--white);text-decoration:none;white-space:nowrap}
+.brand .mark{flex:none;display:block}
+.menu-btn{display:none;flex-direction:column;justify-content:center;gap:5px;width:44px;height:44px;margin-right:-.6rem;padding:0 .6rem;background:none;border:0;cursor:pointer}
+.menu-btn span{display:block;height:2px;background:var(--white);border-radius:2px;transition:transform .2s,opacity .2s}
+.menu-btn[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.menu-btn[aria-expanded="true"] span:nth-child(2){opacity:0}
+.menu-btn[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.topbar nav{display:flex;gap:1.3rem;overflow-x:auto;scrollbar-width:none}
+.topbar nav::-webkit-scrollbar{display:none}
+.topbar nav a{color:#CFE6E3;text-decoration:none;font-weight:500;font-size:.95rem;white-space:nowrap}
+.topbar nav a:hover{color:var(--white)}
+.topbar :focus-visible{outline-color:var(--white)}
+header.hero{padding:3.5rem 0 3rem}
+header.hero p{font-size:1.2rem;max-width:34rem;color:var(--muted);margin:1.1rem 0 1.6rem}
+.btn{display:inline-block;background:var(--teal);color:var(--white);font-weight:600;padding:.85rem 1.4rem;border-radius:999px;text-decoration:none;font-size:1rem}
+.btn:hover{background:var(--teal-d)}
+.scale{margin-top:2.5rem}
+.scale-bar{height:14px;border-radius:7px;background:linear-gradient(90deg,var(--coral) 0 18%,var(--amber) 18% 40%,#9CC46B 40% 70%,var(--teal) 70% 100%);position:relative}
+.scale-bar i{position:absolute;top:-6px;width:26px;height:26px;border-radius:50%;background:var(--white);border:4px solid var(--ink);left:8%;transform:translateX(-50%);animation:climb 2.4s .3s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes climb{to{left:82%}}
+.scale-labels{display:flex;justify-content:space-between;font-size:.85rem;color:var(--muted);margin-top:.7rem}
+
+.factors{display:flex;height:64px;border-radius:12px;overflow:hidden;gap:3px;margin:1.5rem 0 1rem}
+.factors button{border:0;color:var(--white);font:600 .95rem var(--body);cursor:pointer;flex:1;min-width:0;display:flex;align-items:flex-end;padding:.5rem .6rem;text-align:left;transition:filter .15s}
+.factors button[aria-pressed="false"]{filter:saturate(.5)}
+.f1{background:var(--teal-d)}.f2{background:var(--teal)}.f3{background:#2F7149}.f4{background:#8A5F0A}.f5{background:#B8402B}
+.panel{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:1.4rem}
+.panel p{margin:.5rem 0 0}
+.panel .tip{margin-top:.9rem;padding-top:.9rem;border-top:1px dashed var(--line);font-weight:500}
+.small{font-size:.9rem;color:var(--muted)}
+
+.calc{display:grid;gap:1rem;grid-template-columns:1fr 1fr}
+label{display:block;font-weight:600;font-size:.95rem;margin-bottom:.3rem}
+input[type=number]{width:100%;font:inherit;padding:.7rem .8rem;border:1.5px solid var(--line);border-radius:10px;background:var(--white);color:var(--ink)}
+.out{grid-column:1/-1;background:var(--ink);color:var(--white);border-radius:14px;padding:1.4rem}
+.out .pct{font:700 3rem/1 var(--display)}
+.meter{height:10px;background:#2B4650;border-radius:5px;margin:.9rem 0;position:relative;overflow:hidden}
+.meter span{position:absolute;inset:0 auto 0 0;width:0;background:var(--amber);border-radius:5px;transition:width .35s}
+.out p{margin:.3rem 0;color:#D5E3E0}
+@media(max-width:560px){.calc{grid-template-columns:1fr}
+.factors{height:auto;flex-wrap:wrap;border-radius:12px}
+.factors button{flex:1 1 calc(33.333% - 3px);min-height:56px;font-size:.9rem;overflow-wrap:anywhere}
+.topbar .wrap{flex-wrap:wrap;padding-top:.5rem;padding-bottom:.5rem}
+.menu-btn{display:flex}
+.topbar nav{display:none;order:3;width:100%;flex-direction:column;gap:0;overflow:visible;padding-bottom:.4rem}
+.topbar nav.open{display:flex}
+.topbar nav a{padding:.85rem 0;font-size:1.05rem;border-top:1px solid rgba(255,255,255,.18)}
+html{scroll-padding-top:4rem}}
+
+.plan{list-style:none;margin:1.5rem 0 0;padding:0;display:grid;gap:.7rem}
+.plan label{display:flex;gap:.8rem;align-items:flex-start;background:var(--white);border:1px solid var(--line);border-radius:12px;padding:1rem;font-weight:400;cursor:pointer;margin:0}
+.plan input{width:1.3rem;height:1.3rem;margin-top:.2rem;accent-color:var(--teal);flex:none}
+.plan strong{display:block}
+.plan input:checked + span{opacity:.55}
+.progress{font-weight:600;margin-top:1rem}
+
+.block{margin-top:2.2rem}.block h3{margin-bottom:.2rem}.block p,.prose p{margin:.7rem 0 0;max-width:62ch}
+.do{background:var(--white);border-left:4px solid var(--teal);border-radius:0 10px 10px 0;padding:.7rem 1rem;font-weight:500}
+.list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:1rem}
+.list li{--bar:var(--amber);padding-left:1.1rem;border-left:3px solid var(--bar);max-width:62ch}
+.list li:nth-child(4n+2){--bar:var(--coral)}
+.list li:nth-child(4n+3){--bar:#6FA33A}
+.list li:nth-child(4n){--bar:var(--teal)}
+.list strong{display:block}
+.news{list-style:none;margin:1.4rem 0 0;padding:0;display:grid;gap:.9rem}
+.news li{--bar:var(--amber);background:var(--white);border:1px solid var(--line);border-left:5px solid var(--bar);border-radius:0 12px 12px 0;padding:1rem 1.1rem;max-width:62ch}
+.news li:nth-child(4n+2){--bar:var(--coral)}
+.news li:nth-child(4n+3){--bar:#6FA33A}
+.news li:nth-child(4n){--bar:var(--teal)}
+.news .meta{display:flex;flex-wrap:wrap;gap:.2rem .7rem;align-items:center;font-size:.85rem;color:var(--muted);font-weight:500}
+.news .tag{font-weight:700;font-size:.75rem;letter-spacing:.05em;text-transform:uppercase;color:var(--ink)}
+.news h3{margin-top:.35rem}
+.news p{margin:.4rem 0 0}
+.road{list-style:none;margin:1.5rem 0 0;padding:0 0 0 1.5rem;border-left:3px solid var(--teal)}
+.road li{position:relative;margin-bottom:1.6rem;max-width:62ch}
+.road li::before{content:"";position:absolute;left:calc(-1.5rem - 10px);top:.3rem;width:16px;height:16px;border-radius:50%;background:var(--teal);border:3px solid var(--paper)}
+.road strong{display:block;font:600 1.15rem var(--display)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1.4rem}
+.two .panel p{margin:.6rem 0 0}
+.myth{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:1rem 1.1rem;margin-top:.8rem;max-width:62ch}
+.myth b{display:block;color:var(--coral)}
+@media(max-width:700px){.two{grid-template-columns:1fr}}
+.about{display:grid;grid-template-columns:220px 1fr;gap:2rem;align-items:center}
+.about img{width:220px;height:220px;max-width:100%;aspect-ratio:1/1;object-fit:cover;object-position:center top;border-radius:24px;border:4px solid var(--white);box-shadow:0 0 0 1px var(--line);display:block;justify-self:start;align-self:start}
+.about p{margin:.7rem 0 0}
+@media(max-width:560px){.about{grid-template-columns:1fr}.about img{width:180px;height:180px}}
+details{border-bottom:1px solid var(--line);padding:1rem 0}
+summary{font-weight:600;cursor:pointer}
+details p{margin:.6rem 0 0;color:var(--muted)}
+
+footer{padding:2.5rem 0 3.5rem;border-top:1px solid var(--line)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.scale-bar i{animation:none;left:82%}.meter span{transition:none}}
+
+.hub-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin:1.5rem 0}.hub-card{background:var(--white);border:1px solid var(--line);border-top:4px solid var(--teal);border-radius:14px;padding:1.15rem;display:flex;flex-direction:column;align-items:flex-start}.hub-card:nth-child(2){border-top-color:var(--amber)}.hub-card:nth-child(3){border-top-color:var(--coral)}.hub-card h3{margin:.65rem 0}.hub-card p{margin:0 0 1rem;color:var(--muted);font-size:.95rem}.hub-card a{margin-top:auto;font-weight:600}.eyebrow{font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.07em;color:var(--teal-d)}.article{max-width:70ch;margin:auto;padding:2rem 0 3rem}.article h1{font-size:clamp(2rem,6vw,3.4rem)}.article h2{font-size:1.6rem;margin:2rem 0 .5rem}.article p{margin:.8rem 0}.article .lede{font-size:1.2rem}.crumb{margin:1.5rem 0;color:var(--muted);font-size:.9rem}.article-meta{color:var(--muted);font-size:.9rem}.hub-nav{display:flex;flex-wrap:wrap;gap:1rem}.hub-nav a[aria-current]{color:white;text-decoration:underline}.sources{border-top:1px solid var(--line);margin-top:2rem;padding-top:1rem}.sources h2{margin-top:0}@media(max-width:700px){.hub-cards{grid-template-columns:1fr}}
+.hub-feature{background:var(--teal-d);color:var(--white);border-radius:16px;padding:clamp(1.25rem,4vw,2rem);margin:0 0 1.75rem;border-top:4px solid var(--amber)}.hub-feature .eyebrow,.hub-feature .article-meta{color:#CFE6E3}.hub-feature h2,.hub-feature h3{font-size:clamp(1.65rem,4vw,2.3rem);margin:.65rem 0}.hub-feature p{max-width:62ch;margin:.6rem 0 1rem;color:#E1EFED}.hub-feature .btn{background:var(--white);color:var(--teal-d)}.hub-feature .btn:hover{background:#E1EFED}.hub-feature a:focus-visible{outline-color:var(--amber)}</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "headline": "Credit Score Hub", "description": "UK credit education, practical tips and Raise Your Score updates.", "url": "https://raiseyourscore.co.uk/hub/"}</script></head><body><div class="topbar"><div class="wrap" style="flex-wrap:wrap"><a class="brand" href="/"><svg class="mark" viewBox="0 0 100 100" width="32" height="32" aria-hidden="true" focusable="false"><rect width="100" height="100" rx="22" fill="#F3F7F6"/><rect x="20" y="62" width="11" height="18" rx="5.5" fill="#D8553F"/><rect x="36.3" y="48" width="11" height="32" rx="5.5" fill="#F2B138"/><rect x="52.6" y="34" width="11" height="46" rx="5.5" fill="#6FA33A"/><rect x="68.9" y="20" width="11" height="60" rx="5.5" fill="#0B6E69"/></svg>Raise Your Score</a><div class="hub-nav"><a style="color:white" href="/">Guide</a><a aria-current="page" href="/hub/">Credit Score Hub</a></div></div></div><main class="wrap"><header class="hero"><div class="eyebrow">Raise Your Score / The Hub</div><h1>Credit Score Hub</h1><p>Understand credit, build better habits and keep up with changes that matter.</p></header>@@FEATURE@@<h2>Latest articles</h2>@@CARDS@@<p class="small">Our topics: credit education, practical tips, credit news and site updates. <a href="/hub/editorial-policy/">How we approach our content</a>.</p></main><footer><div class="wrap small"><p><a href="/">Main guide</a> · <a href="/hub/">Credit Score Hub</a> · <a href="/hub/editorial-policy/">Editorial policy</a></p><p>General information, not personalised financial advice. For free, impartial debt help, visit <a href="https://www.moneyhelper.org.uk/">MoneyHelper</a> or <a href="https://www.stepchange.org/">StepChange</a>.</p></div></footer></body></html>
